@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediCloud - Run Your Virtual Clinic Effortlessly</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!--  NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3">
+  <div class="container">
+    <a class="navbar-brand fw-medium d-flex align-items-center" href="#">
+      <span class="logo-circle d-inline-flex align-items-center justify-content-center rounded-circle bg-primary fw-semibold me-2">M</span>
+      MediCloud
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" title="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-between" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link px-3" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#how-it-works">How It Works</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#" class="btn btn-primary rounded-pill px-4 d-none d-lg-inline-block">Get a Demo</a>
+    </div>
+  </div>
+</nav>
+
+<!--  HERO SECTION  -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="row align-items-center">
+
+      <!-- Left column: text -->
+      <div class="col-lg-6">
+        <span class="bg-dark bg-opacity-75 d-inline-flex align-items-center gap-2 rounded-pill text-white px-3 py-2 small">
+          <i class="bi bi-shield-check"></i> HIPAA Compliant &amp; Secure
+        </span>
+        <h1 class="display-4 fw-normal my-4">Run Your Virtual Clinic Effortlessly</h1>
+        <p class="text-muted fw-light mb-4" style="max-width: 480px;">
+          All-in-one telehealth platform designed for modern practices. Manage
+          patients, clinical notes, and secure HD video consultations in one
+          unified workspace.
+        </p>
+        <div class="d-flex gap-3">
+          <a href="#" class="btn btn-primary rounded-pill px-4">Get a Demo</a>
+          <a href="#" class="btn btn-outline-dark rounded-pill px-4">Take a Quick tour</a>
+        </div>
+      </div>
+
+      <!-- Right column: image with floating badges -->
+      <div class="col-lg-6">
+        <div class="hero-image-wrap position-relative d-flex justify-content-center align-items-center mt-5 mt-lg-0">
+          <div class="hero-circle-bg position-absolute rounded-circle bg-light"></div>
+          <span class="floating-badge bg-dark bg-opacity-75 position-absolute rounded-pill text-white px-3 py-2 small fw-medium shadow badge-ehr">EHR</span>
+          <span class="floating-badge bg-primary position-absolute rounded-pill text-white px-3 py-2 small fw-medium shadow badge-patients">Patients Experience</span>
+          <span class="floating-badge bg-dark bg-opacity-75 position-absolute rounded-pill text-white px-3 py-2 small fw-medium shadow badge-billing">Billing and Payments</span>
+          <img src="b6d98105ee63b3f87fc359bc976c3d51.jpg" alt="Doctor holding a tablet" class="img-fluid position-relative hero-img">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUSTED BY SECTION  -->
+<section class="bg-light py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-3 mb-4 mb-lg-0">
+        <h5 class="fw-semibold">Trusted by</h5>
+        <p class="text-muted small mb-0">We safeguard your practice with full security and HIPAA compliance.</p>
+      </div>
+      <div class="col-lg-9">
+        <div class="row text-center text-lg-start">
+          <div class="col-6 col-lg-3 mb-3 mb-lg-0 d-flex justify-content-center justify-content-lg-start">
+            <img src="logoipsum-410.png" alt="Client logo 1" class="logo-item">
+          </div>
+          <div class="col-6 col-lg-3 mb-3 mb-lg-0 d-flex justify-content-center justify-content-lg-start">
+            <img src="logoipsum-416.png" alt="Client logo 2" class="logo-item">
+          </div>
+          <div class="col-6 col-lg-3 d-flex justify-content-center justify-content-lg-start">
+            <img src="logoipsum-426.png" alt="Client logo 3" class="logo-item">
+          </div>
+          <div class="col-6 col-lg-3 d-flex justify-content-center justify-content-lg-start">
+            <img src="logoipsum-435 (1).png" alt="Client logo 4" class="logo-item">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  FEATURES SECTION  -->
+<section class="py-5 my-4" id="features">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width: 560px;">
+      <h2 class="fw-normal">Clinical Excellence Integrated</h2>
+      <p class="text-muted fw-light mb-0">Everything you need to provide top-tier care from anywhere in the world.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="bg-light rounded-4 p-4 h-100">
+          <i class="bi bi-camera-video fs-3 mb-3 d-block"></i>
+          <h5 class="fw-medium">Video Consultations</h5>
+          <p class="text-muted small fw-light mb-0">HD, peer-to-peer encrypted video calls with built-in waiting rooms and screen sharing.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="bg-light rounded-4 p-4 h-100">
+          <i class="bi bi-calendar2-check fs-3 mb-3 d-block"></i>
+          <h5 class="fw-medium">Scheduling</h5>
+          <p class="text-muted small fw-light mb-0">Automated booking, timezone detection, and calendar sync with Google and Outlook.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="bg-light rounded-4 p-4 h-100">
+          <i class="bi bi-suit-heart fs-3 mb-3 d-block"></i>
+          <h5 class="fw-medium">Digital EHR</h5>
+          <p class="text-muted small fw-light mb-0">Structured clinical notes, ICD-10 coding, and longitudinal patient health records.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="bg-light rounded-4 p-4 h-100">
+          <i class="bi bi-prescription2 fs-3 mb-3 d-block"></i>
+          <h5 class="fw-medium">ePrescriptions</h5>
+          <p class="text-muted small fw-light mb-0">Securely send prescriptions directly to pharmacies with automated interactions check.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="bg-light rounded-4 p-4 h-100">
+          <i class="bi bi-credit-card fs-3 mb-3 d-block"></i>
+          <h5 class="fw-medium">Payments</h5>
+          <p class="text-muted small fw-light mb-0">Integrated billing, insurance claims processing, and direct patient payments.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="bg-light rounded-4 p-4 h-100">
+          <i class="bi bi-shield-check fs-3 mb-3 d-block"></i>
+          <h5 class="fw-medium">Secure &amp; Compliant</h5>
+          <p class="text-muted small fw-light mb-0">SOC2 Type II, HIPAA, and GDPR compliant with data residency options.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GET STARTED / STEPS SECTION -->
+<section class="bg-dark p-4 p-md-5" id="how-it-works">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width: 620px;">
+      <h2 class="text-white fw-normal">Get started with MediCloud in 3 easy steps</h2>
+      <p class="text-white-50 fw-light mb-0">
+        Simple, supported, and designed to fit the way you work. From setup to go-live,
+        we&rsquo;ll guide you every step so your practice sees value from day one.
+      </p>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-md-4 text-center mb-4">
+        <span class="step-number d-inline-flex align-items-center justify-content-center rounded-circle bg-white fw-medium mb-3">1</span>
+        <h5 class="text-white fw-medium">Sign Up</h5>
+        <p class="text-white-50 small fw-light mx-auto" style="max-width: 300px;">Create your provider profile and customize your clinic branding.</p>
+      </div>
+
+      <div class="col-md-4 text-center mb-4">
+        <span class="step-number d-inline-flex align-items-center justify-content-center rounded-circle bg-white fw-medium mb-3">2</span>
+        <h5 class="text-white fw-medium">Add Staff</h5>
+        <p class="text-white-50 small fw-light mx-auto" style="max-width: 300px;">Invite your team of doctors, specialists, and front-desk admins.</p>
+      </div>
+
+      <div class="col-md-4 text-center mb-4">
+        <span class="step-number d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white fw-medium mb-3">3</span>
+        <h5 class="text-white fw-medium">Start Consults</h5>
+        <p class="text-white-50 small fw-light mx-auto" style="max-width: 300px;">Begin hosting secure consultations and managing patient care.</p>
+      </div>
+    </div>
+
+    <div class="d-flex gap-3 justify-content-center">
+      <a href="#" class="btn btn-primary rounded-pill px-4">Get a Demo</a>
+      <a href="#" class="btn btn-outline-light rounded-pill px-4">Take a Quick tour</a>
+    </div>
+  </div>
+</section>
+
+<!-- CRYSTAL CLEAR CARE SECTION  -->
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-6">
+        <img src="5e879fc5b62c79678cdde3b3ee7e8ccc.jpg" class="img-fluid rounded-4 w-100" alt="Doctor consultation">
+      </div>
+
+      <div class="col-lg-6">
+        <h2 class="fw-normal mb-3">Crystal Clear Care</h2>
+        <p class="text-muted fw-light mb-4" style="max-width: 460px;">
+          Experience zero-latency video consultations designed for clinical
+          accuracy. Share medical records and record sessions with one click.
+        </p>
+        <ul class="list-unstyled">
+          <li class="d-flex align-items-center gap-2 mb-3"><i class="bi bi-check-circle-fill text-success"></i> 4K Resolution Video Support</li>
+          <li class="d-flex align-items-center gap-2 mb-3"><i class="bi bi-check-circle-fill text-success"></i> Built-in AI Scribe for clinical notes</li>
+          <li class="d-flex align-items-center gap-2 mb-3"><i class="bi bi-check-circle-fill text-success"></i> Integrated vitals monitoring</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--  TESTIMONIALS SECTION -->
+<section class="bg-light py-5" id="testimonials">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width: 580px;">
+      <h2 class="fw-normal">What success looks like with MediCloud</h2>
+      <p class="text-muted fw-light mb-0">
+        Our clients don&rsquo;t just work with us, they grow with us. Here&rsquo;s what a few of our
+        satisfied customers had to say about their experience with MediCloud.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Dr. Yoshi nori -->
+      <div class="col-md-4">
+        <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+          <i class="bi bi-quote fs-3 text-secondary-emphasis d-block mb-2"></i>
+          <p class="fst-italic small fw-light mb-4">MediCloud has significantly improved the operations of my pediatric practice. The patient experience is notably seamless, and we have seen a 40% reduction in no-show rates.</p>
+          <div class="d-flex align-items-center gap-2">
+            <img src="ab30c3819fb5b379e33e47785aa49a11.jpg" alt="Dr. Yoshi nori" class="rounded-circle testimonial-avatar">
+            <div>
+              <div class="fw-medium small">Dr. Yoshi nori</div>
+              <div class="text-muted small">Pediatrician</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dr. Hamada Asahi -->
+      <div class="col-md-4">
+        <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+          <i class="bi bi-quote fs-3 text-secondary-emphasis d-block mb-2"></i>
+          <p class="fst-italic small fw-light mb-4">As a cardiologist, split-second data access can mean the difference in a cath lab emergency.CardioSync gives me real-time patient vitals with zero lag compliant, fast, and built for how we actually work.</p>
+          <div class="d-flex align-items-center gap-2">
+            <img src="af385c5555456bb9865c96e977a06840.jpg" alt="Dr. Hamada Asahi" class="rounded-circle testimonial-avatar">
+            <div>
+              <div class="fw-medium small">Dr. Hamada Asahi</div>
+              <div class="text-muted small">Cardiologist</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dr. gissell -->
+      <div class="col-md-4">
+        <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+          <i class="bi bi-quote fs-3 text-secondary-emphasis d-block mb-2"></i>
+          <p class="fst-italic small fw-light mb-4">Expanding my psychiatric practice across state lines was only possible because of their robust licensing and scheduling tools.</p>
+          <div class="d-flex align-items-center gap-2">
+            <img src="a46748a4027fb39b4fcb3e5f076087ed.jpg" alt="Dr. gissell" class="rounded-circle testimonial-avatar">
+            <div>
+              <div class="fw-medium small">Dr. gissell</div>
+              <div class="text-muted small">Psychiatrist</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  PRICING SECTION -->
+<section class="py-5 my-4" id="pricing">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width: 560px;">
+      <h2 class="fw-normal">Flexible Plans for Every Scale</h2>
+      <p class="text-muted fw-light mb-0">Everything you need to provide top-tier care from anywhere in the world.</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Starter -->
+      <div class="col-md-6 col-lg-4">
+        <div class="border rounded-4 p-4 h-100 d-flex flex-column">
+          <span class="text-uppercase small fw-medium text-muted mb-2">Starter</span>
+          <div class="fs-2 fw-semibold mb-3">$49<span class="fs-6 fw-normal text-muted">/mo</span></div>
+          <ul class="list-unstyled flex-grow-1 mb-4">
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> 1 Provider</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> Unlimited Consultations</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> Basic EHR</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small text-muted"><i class="bi bi-x-lg text-muted"></i> AI Note Assistant</li>
+          </ul>
+          <a href="#" class="btn btn-outline-dark rounded-pill w-100">Select Plan</a>
+        </div>
+      </div>
+
+      <!-- Professional -->
+      <div class="col-md-6 col-lg-4">
+        <div class="border border-primary border-2 rounded-4 p-4 h-100 d-flex flex-column position-relative shadow">
+          <span class="badge bg-primary rounded-pill position-absolute top-0 start-50 translate-middle px-3 py-2">Most Popular</span>
+          <span class="text-uppercase small fw-medium text-muted mb-2">Professional</span>
+          <div class="fs-2 fw-semibold mb-3">$129<span class="fs-6 fw-normal text-muted">/mo</span></div>
+          <ul class="list-unstyled flex-grow-1 mb-4">
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> Up to 5 Providers</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> Full EHR &amp; ePrescriptions</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> Custom Branding</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> AI Clinical Assistant</li>
+          </ul>
+          <a href="#" class="btn btn-primary rounded-pill w-100">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="col-md-6 col-lg-4">
+        <div class="bg-light rounded-4 p-4 h-100 d-flex flex-column">
+          <span class="text-uppercase small fw-medium text-muted mb-2">Enterprise</span>
+          <div class="fs-3 fw-semibold mb-3">Custom</div>
+          <ul class="list-unstyled flex-grow-1 mb-4">
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> Unlimited Providers</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> Dedicated Success Manager</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> API &amp; Webhook Access</li>
+            <li class="d-flex align-items-center gap-2 mb-2 small"><i class="bi bi-check-lg text-success"></i> On-Prem Data Hosting</li>
+          </ul>
+          <a href="#" class="btn btn-outline-dark rounded-pill w-100">Contact Sales</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ SECTION ============ -->
+<!-- ============ FAQ SECTION ============ -->
+<section class="faq-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="text-muted">Simple, supported, and designed to fit the way you work. From setup to go-live, we'll guide you every step so your practice sees value from day one.</p>
+    </div>
+    
+    <div class="accordion accordion-flush" id="faqAccordion" style="max-width: 700px; margin: 0 auto;">
+      <!-- Q1 -->
+      <div class="accordion-item mb-3">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+            Is MediCloud HIPAA compliant?
+          </button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes, MediCloud is fully HIPAA compliant and secure.</div>
+        </div>
+      </div>
+      
+      <!-- Q2 -->
+      <div class="accordion-item mb-3">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+            How does billing and payment work?
+          </button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">We offer seamless, integrated billing tools designed to reduce administrative overhead.</div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="accordion-item mb-3">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+            Can I integrate my current EHR?
+          </button>
+        </h2>
+        <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes, our platform supports robust integration with most major EHR systems.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-dark text-white-50 py-5 mt-4">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-md-3">
+        <h5 class="text-white fw-medium mb-3">MediCloud</h5>
+        <p class="small fw-light">Empowering healthcare providers with modern, secure, and intuitive digital clinic tools.</p>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-white fw-medium mb-3">Product</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2">Telehealth Video</li>
+          <li class="mb-2">Patient Portal</li>
+          <li class="mb-2">Smart Billing</li>
+          <li class="mb-2">ePrescriptions</li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-white fw-medium mb-3">Company</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2">About Us</li>
+          <li class="mb-2">Careers</li>
+          <li class="mb-2">Press Kit</li>
+          <li class="mb-2">Security</li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-white fw-medium mb-3">Legal</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2">Privacy Policy</li>
+          <li class="mb-2">Terms of Service</li>
+          <li class="mb-2">HIPAA Compliance</li>
+          <li class="mb-2">GDPR</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <div class="small">© 2026 MediCloud. HIPAA Compliant &amp; Secure.</div>
+        <div class="small opacity-75">All rights reserved by <strong class="text-white">Codescandy</strong> - Distributed by <strong class="text-white">ThemeWagon</strong></div>
+      </div>
+      <div class="col-md-4 text-md-end small">
+        System Status: <strong class="text-white">Operational</strong>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

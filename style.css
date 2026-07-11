@@ -1,0 +1,117 @@
+:root {
+  --bs-primary: #5BA3D9;        
+  --bs-primary-rgb: 91, 163, 217;
+  --bs-dark: #1B4332;           
+  --bs-dark-rgb: 27, 67, 50;
+  --bs-accent: #E8873A;        
+
+  --text-main: #08090a; 
+  
+  --bs-body-font-family: 'Poppins', sans-serif;
+  --bs-body-font-weight: 400;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  color: var(--text-main); 
+}
+
+
+section {
+  padding-top: 100px !important;    
+  padding-bottom: 100px !important; 
+}
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+.btn-primary:hover,
+.btn-primary:active {
+  background-color: #4589BD;
+  border-color: #4589BD;
+}
+.logo-item {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.85;
+}
+.logo-circle {
+  width: 30px;
+  height: 30px;
+  font-size: 0.95rem;
+}
+.hero-circle-bg {
+  width: 380px;
+  height: 380px;
+  z-index: 0;
+  background-color: var(--bs-primary);
+}
+.hero-img {
+  z-index: 1;
+  height: 480px;
+  object-fit: cover;
+  object-position: top center;
+}
+.floating-badge {
+  z-index: 2;
+  white-space: nowrap;
+}
+.badge-ehr {
+  top: 20%;
+  left: 12%;
+}
+.badge-patients {
+  top: 34%;
+  right: 6%;
+}
+.badge-billing {
+  bottom: 28%;
+  left: 8%;
+}
+.steps-section{
+  background-color: #A8D4E8;
+  padding: 4rem 2rem;
+  margin: 0 auto 5rem;
+  max-width: 100%;
+}
+.step-number {
+  width: 40px;
+  height: 40px;
+  font-size: 0.95rem;
+  background-color: var(--bs-dark);
+  color: #1ca3af;
+}
+.testimonial-avatar {
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+}
+/* Override Bootstrap's default active background and text color */
+.accordion-button:not(.collapsed) {
+    background-color: #ffffff !important; 
+    color: #212529 !important;          
+    box-shadow: none !important;        
+}
+
+/* Optional: Removes the blue border ring that appears on click */
+.accordion-button:focus {
+    box-shadow: none !important;
+    border-color: #dee2e6;
+}
+
+/* Small responsive tweak for the floating badges on mobile */
+@media (max-width: 991px) {
+  .badge-ehr { left: 0; }
+  .badge-patients { right: 0; }
+  .badge-billing { left: 0; }
+}
+
+/* Orange accent utility for small highlights (badges, icons, tags) */
+.text-accent {
+  color: var(--bs-accent) !important;
+}
+.bg-accent {
+  background-color: var(--bs-accent) !important;
+}
